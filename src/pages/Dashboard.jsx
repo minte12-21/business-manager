@@ -26,7 +26,7 @@ export default function Dashboard() {
   return (
     <div>
       <div className="page-header">
-        <h1>Dashboard Hello gule! manage everything</h1>
+        <h1>Dashboard </h1>
         
         <PeriodTabs value={period} onChange={setPeriod} />
       </div>
